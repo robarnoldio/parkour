@@ -97,6 +97,8 @@
             <button id="vcard-btn" style="margin-top: 1.5rem; padding: 10px 20px; border-radius: 12px; border: 1px solid #ccc; background: white; font-size: 1rem; cursor: pointer;">
                 Download vCard
             </button>
+            <div class="label" style="margin-top: 1.5rem;">Email</div>
+            <a href="mailto:rob@robarnold.io">rob@robarnold.io</a>
         </div>
     </div>
 
@@ -106,6 +108,7 @@
 VERSION:3.0
 FN:Rob Arnold
 TEL;TYPE=CELL:+19139154789
+EMAIL:rob@robarnold.io
 END:VCARD`;
             
             const blob = new Blob([vCardData], { type: 'text/vcard' });
